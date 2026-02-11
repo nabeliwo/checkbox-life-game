@@ -1,0 +1,15 @@
+{
+  "name": "checkbox-life-game",
+  "version": "1.0.0",
+  "description": "Conway's Game of Life implementation useing HTML checkboxes, built with React and Vanilla JS",
+  "scripts": {
+    "dev:react": "pnpm --filter @checkbox-life-game/react dev",
+    "build:core": "pnpm --filter @checkbox-life-game/core build",
+    "build:all": "pnpm -r build"
+  },
+  "author": "nabeliwo",
+  "packageManager": "pnpm@10.5.2",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
