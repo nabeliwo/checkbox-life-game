@@ -1,0 +1,8 @@
+.cell {
+  margin: 0;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  vertical-align: top;
+  cursor: pointer;
+}

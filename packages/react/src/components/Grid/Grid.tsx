@@ -1,5 +1,6 @@
 import { FC } from "react"
-import { Cell } from "./Cell"
+import { Cell } from "../Cell"
+import styles from "./Grid.module.css"
 
 type Props = {
   cells: boolean[][]
@@ -7,9 +8,9 @@ type Props = {
 }
 
 export const Grid: FC<Props> = ({ cells, onToggleCell }) => (
-  <div>
+  <div className={styles.grid}>
     {cells.map((row, r) => (
-      <div key={r}>
+      <div key={r} className={styles.row}>
         {row.map((cell, c) => (
           <Cell
             key={c}
